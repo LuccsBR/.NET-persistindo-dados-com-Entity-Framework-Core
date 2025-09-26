@@ -5,6 +5,12 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ScreenSound", "ScreenSound\ScreenSound.csproj", "{A9CCE41C-6657-42BF-AED4-F3F578033037}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScreenSound.API", "ScreenSound.API\ScreenSound.API.csproj", "{C3A762BD-839A-460D-B7F5-42F6326396E0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScreenSound.Shared.Modelos", "ScreenSound.Shared.Modelos\ScreenSound.Shared.Modelos.csproj", "{0B150B43-22BC-4F5E-A80B-A970B6FFE499}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScreenSound.Shares.Dados", "ScreenSound.Shares.Dados\ScreenSound.Shares.Dados.csproj", "{279258D2-FCAD-4028-87A3-F647A226B6C0}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,8 +21,23 @@ Global
 		{A9CCE41C-6657-42BF-AED4-F3F578033037}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{A9CCE41C-6657-42BF-AED4-F3F578033037}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A9CCE41C-6657-42BF-AED4-F3F578033037}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3A762BD-839A-460D-B7F5-42F6326396E0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3A762BD-839A-460D-B7F5-42F6326396E0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3A762BD-839A-460D-B7F5-42F6326396E0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3A762BD-839A-460D-B7F5-42F6326396E0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B150B43-22BC-4F5E-A80B-A970B6FFE499}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B150B43-22BC-4F5E-A80B-A970B6FFE499}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B150B43-22BC-4F5E-A80B-A970B6FFE499}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B150B43-22BC-4F5E-A80B-A970B6FFE499}.Release|Any CPU.Build.0 = Release|Any CPU
+		{279258D2-FCAD-4028-87A3-F647A226B6C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{279258D2-FCAD-4028-87A3-F647A226B6C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{279258D2-FCAD-4028-87A3-F647A226B6C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{279258D2-FCAD-4028-87A3-F647A226B6C0}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {79AC2ED6-E4E5-47DC-BFEA-B5BA9CCF2063}
 	EndGlobalSection
 EndGlobal
